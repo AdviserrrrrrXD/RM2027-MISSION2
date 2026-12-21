@@ -1,0 +1,6 @@
+build/
+.vscode/
+*.avi
+*.mp4
+*.jpg
+*.o
